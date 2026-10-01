@@ -1,5 +1,5 @@
 import pandas as pd
-url = "https://raw.githubusercontent.com/mwaskom/seaborn-data/master/iris.csv"
+url = "https://raw.githubusercontent.com/Opensourcefordatascience/Data-sets/master/blood_pressure.csv"
 df = pd.read_csv(url)
 print("First five rows of the dataset:")
 print(df.head())
